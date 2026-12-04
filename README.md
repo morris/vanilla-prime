@@ -29,11 +29,12 @@ of contemporary web development.
 
 ## Quick Start
 
-- Install [Node.js](https://nodejs.org/) >= 20.
+- Install [Node.js](https://nodejs.org/) LTS.
 - Open a terminal.
 - Run `git clone --depth=1 https://github.com/morris/vanilla-prime.git my-website`.
 - Run `cd my-website`.
 - Run `npm install`.
+- Derive `.env` from `.env-example`
 - Run `npm run dev`.
 - Visit http://localhost:8080.
 - Work on `./src`, `./public`, and anything else really.

@@ -17,4 +17,3 @@ cp public/js/env.js build/js
 
 bash scripts/minify.sh
 cbst build dist cbst.json
-cp build/js/env.js dist/js

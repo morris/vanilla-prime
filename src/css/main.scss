@@ -57,7 +57,7 @@ body {
   }
 
   > .title {
-    margin: 0;
+    margin: 0.5em 0 0 0;
     font-size: 4em;
     font-weight: bold;
     line-height: 1.25em;
@@ -95,7 +95,7 @@ body {
   }
 
   > .version {
-    margin: 3em 0;
+    margin: 3em 0 0 0;
     letter-spacing: 0.55em;
     word-spacing: 0.35em;
     transform: scale(1, 0.65);
