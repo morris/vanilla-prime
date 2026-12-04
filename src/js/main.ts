@@ -1,4 +1,4 @@
-import { qsa } from './vendor/exdom.js';
+import { qsa, qsr, setText } from './vendor/exdom.js';
 
 const COLORS = ['#FFF', '#FFDC00', '#39CCCC', '#F012BE', '#01FF70', '#7FDBFF'];
 const BACKGROUNDS = ['#000', '#FF4136', '#0074D9', '#85144B', '#001F3F'];
@@ -11,6 +11,8 @@ export function getDesign(index: number) {
 }
 
 export function SplashScreen(el: HTMLElement) {
+  const versionEl = qsr(el, '.version');
+
   let index = 0;
   let timeout = setTimeout(setNextDesign, 2500);
 
@@ -27,6 +29,8 @@ export function SplashScreen(el: HTMLElement) {
 
     el.style.color = color;
     el.style.background = background;
+
+    setText(versionEl, `Ver. ${env.PRIME_VERSION}`);
   }
 
   el.addEventListener('click', setNextDesign);

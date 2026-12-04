@@ -1,5 +1,6 @@
 services:
   server:
     build: .
+    env_file: .env
     ports:
       - 8080:8080

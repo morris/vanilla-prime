@@ -6,3 +6,4 @@
 /public/css
 /src/js/vendor
 /test-results
+.env

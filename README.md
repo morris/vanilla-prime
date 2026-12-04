@@ -183,6 +183,17 @@ The provided test setup supports test coverage for both.
 
 Hack on scripts and config files as needed.
 
+## Environment Variables
+
+Environment variables starting with `PRIME_`
+are automatically injected into `window.env`
+during development and at build time.
+Adjust `src/env.d.ts` for type-safe environment variables.
+
+The `scripts/env.sh` may also be run separately,
+e.g. when the environment variables are determined at runtime.
+See `Dockerfile` for an example.
+
 ## For Library Authors
 
 ### JavaScript
@@ -219,6 +230,5 @@ Notable open questions include:
 - Can routing be done reasonably well with vanilla means?
 - Can vendoring be reasonably automated?
 - What is our stance on server-side generation?
-- How could environment variables be passed?
 
 The work continues...

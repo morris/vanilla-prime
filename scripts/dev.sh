@@ -5,6 +5,7 @@ set -o pipefail
 set -x
 
 bash scripts/vendor.sh
+bash scripts/env.sh
 
 (trap 'kill 0' SIGINT; \
   tsc --project tsconfig.dev.json --watch --preserveWatchOutput & \

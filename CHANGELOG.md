@@ -2,6 +2,7 @@
 
 ## 12/2026
 
+- Add environment variable support
 - Update dependencies
 
 ## ß4/2026

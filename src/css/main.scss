@@ -94,6 +94,14 @@ body {
     text-transform: uppercase;
   }
 
+  > .version {
+    margin: 3em 0;
+    letter-spacing: 0.55em;
+    word-spacing: 0.35em;
+    transform: scale(1, 0.65);
+    text-transform: uppercase;
+  }
+
   @media screen and (width >= 400px) {
     font-size: 14px;
   }
