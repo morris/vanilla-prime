@@ -1,5 +1,9 @@
 # Changelog
 
+## 12/2026
+
+- Update dependencies
+
 ## ß4/2026
 
 - Update dependencies
