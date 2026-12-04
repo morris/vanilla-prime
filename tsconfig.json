@@ -3,6 +3,7 @@
   "compilerOptions": {
     "moduleResolution": "nodenext",
     "allowJs": true,
+    "types": ["node"],
 
     "noUnusedLocals": true,
 
