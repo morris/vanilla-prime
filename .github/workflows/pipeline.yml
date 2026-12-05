@@ -46,7 +46,7 @@ jobs:
       - run: npm ci --ignore-scripts --no-fund --no-audit
       - run: npm run build
         env:
-          PRIME_VERSION: 12/2026.1
+          PRIME_VERSION: 12/2026.2
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
         with:
